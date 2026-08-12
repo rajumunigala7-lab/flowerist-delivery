@@ -1242,9 +1242,6 @@ html[dir="rtl"] .header-right{
 
 }
 
-* =================================
-   FLOWER BANNER
-================================= */
 
 .flower-banner {
     position: relative;
@@ -2825,8 +2822,6 @@ html[dir="rtl"] .header-right{
 
 }
 
-```css
-/* SERVICES SECTION */
 
 .services-section {
     width: 100%;
@@ -3104,10 +3099,7 @@ html[dir="rtl"] .header-right{
     }
 }
 
-```css
-/* =====================================
-   GALLERY SECTION
-===================================== */
+
 
 .gallery-section {
     width: 100%;
