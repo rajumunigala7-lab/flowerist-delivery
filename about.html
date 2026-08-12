@@ -4,8 +4,964 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="about.css">
 </head>
 <body>
+
+    
+<header class="header">
+ 
+    <!-- Logo -->
+    <a href="index.html" class="logo">
+        <img src="./images/ChatGPT Image Aug 10, 2026, 10_05_03 AM.png" alt="StayEase Logo">
+       
+    </a>
+ 
+    <!-- Navigation -->
+    <nav class="navbar">
+ 
+        <a href="index.html" class="active">Home</a>
+ 
+        <a href="about.html">About</a>
+ 
+        <a href="services.html">services</a>
+ 
+        <a href="blogs.html">Blogs</a>
+ 
+      
+ 
+        <a href="contact.html">Contact</a>
+ 
+    </nav>
+ 
+    <!-- Right Side Buttons -->
+ 
+    <div class="header-right">
+ 
+        <!-- RTL / LTR -->
+ 
+        <button id="rtlBtn" title="Change Direction">
+            <i class="fa-solid fa-language"></i>
+            <span>RTL</span>
+        </button>
+ 
+        <!-- Dark Mode -->
+ 
+        <button id="themeBtn" title="Dark Mode">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+ 
+        <!-- Login -->
+ 
+       
+ 
+        <!-- Book Now -->
+ 
+        <a href="booking.html" class="book-btn">
+            Book Now
+        </a>
+ 
+    </div>
+    </header>
+   
+<script>
+const themeBtn = document.getElementById("themeBtn");
+const rtlBtn = document.getElementById("rtlBtn");
+ 
+// ===============================
+// Restore Saved Theme
+// ===============================
+ 
+const savedTheme = localStorage.getItem("theme");
+ 
+if (savedTheme === "dark") {
+    document.body.classList.add("dark");
+    themeBtn.innerHTML = '<i class="fa-solid fa-sun"></i>';
+} else {
+    document.body.classList.remove("dark");
+    themeBtn.innerHTML = '<i class="fa-solid fa-moon"></i>';
+}
+ 
+// ===============================
+// Restore Saved Direction
+// ===============================
+ 
+const savedDirection = localStorage.getItem("direction");
+ 
+if (savedDirection === "rtl") {
+ 
+    document.documentElement.setAttribute("dir", "rtl");
+ 
+    rtlBtn.innerHTML = `
+        <i class="fa-solid fa-language"></i>
+        <span>LTR</span>
+    `;
+ 
+} else {
+ 
+    document.documentElement.setAttribute("dir", "ltr");
+ 
+    rtlBtn.innerHTML = `
+        <i class="fa-solid fa-language"></i>
+        <span>RTL</span>
+    `;
+}
+ 
+// ===============================
+// Dark / Light Mode
+// ===============================
+ 
+themeBtn.addEventListener("click", () => {
+ 
+    document.body.classList.toggle("dark");
+ 
+    if (document.body.classList.contains("dark")) {
+ 
+        themeBtn.innerHTML = '<i class="fa-solid fa-sun"></i>';
+ 
+        localStorage.setItem("theme", "dark");
+ 
+    } else {
+ 
+        themeBtn.innerHTML = '<i class="fa-solid fa-moon"></i>';
+ 
+        localStorage.setItem("theme", "light");
+    }
+ 
+});
+ 
+// ===============================
+// RTL / LTR
+// ===============================
+ 
+rtlBtn.addEventListener("click", () => {
+ 
+    if (document.documentElement.getAttribute("dir") === "ltr") {
+ 
+        document.documentElement.setAttribute("dir", "rtl");
+ 
+        rtlBtn.innerHTML = `
+            <i class="fa-solid fa-language"></i>
+            <span>LTR</span>
+        `;
+ 
+        localStorage.setItem("direction", "rtl");
+ 
+    } else {
+ 
+        document.documentElement.setAttribute("dir", "ltr");
+ 
+        rtlBtn.innerHTML = `
+            <i class="fa-solid fa-language"></i>
+            <span>RTL</span>
+        `;
+ 
+        localStorage.setItem("direction", "ltr");
+    }
+ 
+});
+ 
+ 
+</script>
+
+
+<section class="about-page-banner">
+
+    <div class="about-banner-overlay"></div>
+
+    <div class="about-banner-content">
+
+        <span>WELCOME TO FLOWERIST</span>
+
+        <h1>
+            About <strong>Us</strong>
+        </h1>
+
+        <p>
+            Discover our story, passion, and commitment
+            to spreading happiness through beautiful flowers.
+        </p>
+
+        <div class="about-breadcrumb">
+            <a href="#">Home</a>
+            <i class="fa-solid fa-angle-right"></i>
+            <span>About Us</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+
+<!-- About Section -->
+<section class="about" id="about">
+
+    <div class="about-container">
+
+        <!-- Image -->
+        <div class="about-image">
+            <img src="./images/w-f2.jpg" alt="Fresh flower delivery">
+        </div>
+
+        <!-- Content -->
+        <div class="about-content">
+
+            <span class="about-badge">ABOUT FLOWERIST</span>
+
+            <h2>
+                Fresh Flowers,
+                <span>Delivered With Love</span>
+            </h2>
+
+            <p>
+                At Flowerist Delivery, we believe flowers have the power
+                to make every moment special. We carefully select fresh,
+                beautiful flowers and create stunning bouquets for every
+                occasion.
+            </p>
+
+            <p>
+                From birthdays and anniversaries to weddings and simple
+                surprises, our team makes sure your flowers are prepared
+                with care and delivered fresh to your doorstep.
+            </p>
+
+            <!-- Features -->
+            <div class="about-features">
+
+                <div class="feature">
+                    <div class="feature-icon">🌸</div>
+                    <div>
+                        <h3>Fresh Flowers</h3>
+                        <p>Freshly picked flowers every day.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">🚚</div>
+                    <div>
+                        <h3>Fast Delivery</h3>
+                        <p>Beautiful flowers delivered on time.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">💝</div>
+                    <div>
+                        <h3>Made With Love</h3>
+                        <p>Every bouquet is carefully arranged.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">🌷</div>
+                    <div>
+                        <h3>Perfect For Every Occasion</h3>
+                        <p>Flowers for every special moment.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="#services" class="about-btn">
+                Explore Our Flowers
+            </a>
+
+        </div>
+
+    </div>
+
+</section><!-- Mission & Vision Section -->
+<section class="mission-vision">
+
+    <div class="mv-heading">
+        <span>OUR PURPOSE</span>
+        <h2>Growing With <strong>Love & Care</strong></h2>
+        <p>
+            At Flowerist Delivery, our goal is to spread happiness,
+            love, and beautiful moments through fresh flowers.
+        </p>
+    </div>
+
+
+    <div class="mv-container">
+
+        <!-- Mission -->
+        <div class="mv-card mission-card">
+
+            <div class="mv-icon">
+                🌸
+            </div>
+
+            <div class="mv-content">
+                <span class="mv-label">OUR MISSION</span>
+
+                <h3>
+                    Bringing Happiness Through Flowers
+                </h3>
+
+                <p>
+                    Our mission is to provide fresh, beautiful, and
+                    carefully arranged flowers that make every occasion
+                    special. We are committed to delivering quality
+                    flowers with care, creativity, and excellent service.
+                </p>
+
+                <p>
+                    Whether it is a birthday, anniversary, wedding, or
+                    a simple gesture of love, we want every Flowerist
+                    delivery to bring a smile to someone's face.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Vision -->
+        <div class="mv-card vision-card">
+
+            <div class="mv-icon">
+                🌷
+            </div>
+
+            <div class="mv-content">
+                <span class="mv-label">OUR VISION</span>
+
+                <h3>
+                    Making Every Moment Bloom
+                </h3>
+
+                <p>
+                    Our vision is to become a trusted flower delivery
+                    service known for freshness, creativity, reliability,
+                    and exceptional customer experiences.
+                </p>
+
+                <p>
+                    We dream of creating a world where sending flowers
+                    is simple, meaningful, and accessible to everyone,
+                    helping people stay connected through the beauty
+                    of flowers.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="process-section">
+
+    <div class="process-heading">
+        <span>OUR PROCESS</span>
+        <h2>How We Make Your <strong>Flowers Bloom</strong></h2>
+        <p>
+            From selecting fresh flowers to delivering beautiful arrangements,
+            we ensure every step is handled with love and care.
+        </p>
+    </div>
+
+
+    <div class="process-container">
+
+        <!-- Step 1 -->
+        <div class="process-card">
+            <div class="process-number">01</div>
+            <div class="process-icon">
+                🌸
+            </div>
+            <h3>Select Fresh Flowers</h3>
+            <p>
+                We carefully choose fresh and beautiful flowers
+                from trusted growers to ensure the best quality.
+            </p>
+        </div>
+
+
+        <!-- Step 2 -->
+        <div class="process-card">
+            <div class="process-number">02</div>
+            <div class="process-icon">
+                💐
+            </div>
+            <h3>Create Beautiful Arrangements</h3>
+            <p>
+                Our skilled florists design elegant bouquets
+                with creativity and attention to detail.
+            </p>
+        </div>
+
+
+        <!-- Step 3 -->
+        <div class="process-card">
+            <div class="process-number">03</div>
+            <div class="process-icon">
+                📦
+            </div>
+            <h3>Careful Packaging</h3>
+            <p>
+                Every flower arrangement is packed safely
+                to keep flowers fresh and beautiful.
+            </p>
+        </div>
+
+
+        <!-- Step 4 -->
+        <div class="process-card">
+            <div class="process-number">04</div>
+            <div class="process-icon">
+                🚚
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>
+                We deliver your flowers on time with care,
+                bringing smiles to your loved ones.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="future-section">
+
+    <!-- Heading -->
+    <div class="future-heading">
+        <span>OUR FUTURE</span>
+        <h2>Growing With <strong>New Dreams</strong></h2>
+        <p>
+            We continuously work towards expanding our services,
+            improving quality, and creating beautiful experiences
+            for our customers.
+        </p>
+    </div>
+
+
+    <div class="future-container">
+
+        <!-- Future Projects -->
+        <div class="future-box">
+
+            <div class="future-title">
+                🌱
+                <h3>Future Projects</h3>
+            </div>
+
+            <div class="project-list">
+
+                <div class="project-card">
+                    <div class="project-icon">🌺</div>
+                    <div>
+                        <h4>Flower Farm Expansion</h4>
+                        <p>
+                            Building our own flower farms to provide
+                            fresher and premium quality flowers.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="project-card">
+                    <div class="project-icon">🚚</div>
+                    <div>
+                        <h4>Faster Delivery Network</h4>
+                        <p>
+                            Expanding delivery services to reach
+                            more cities with fresh flowers.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="project-card">
+                    <div class="project-icon">💻</div>
+                    <div>
+                        <h4>Online Flower Experience</h4>
+                        <p>
+                            Creating a simple and easy platform
+                            for personalized flower ordering.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Certifications -->
+        <div class="future-box certificate-box">
+
+            <div class="future-title">
+                🏆
+                <h3>Our Certifications</h3>
+            </div>
+
+
+            <div class="certificate-list">
+
+                <div class="certificate-card">
+                    <div class="certificate-icon">
+                        ✓
+                    </div>
+                    <div>
+                        <h4>Quality Assurance Certificate</h4>
+                        <p>
+                            Certified standards for flower quality
+                            and customer satisfaction.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="certificate-card">
+                    <div class="certificate-icon">
+                        ✓
+                    </div>
+                    <div>
+                        <h4>Fresh Flower Handling</h4>
+                        <p>
+                            Following professional methods for
+                            flower storage and care.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="certificate-card">
+                    <div class="certificate-icon">
+                        ✓
+                    </div>
+                    <div>
+                        <h4>Customer Service Excellence</h4>
+                        <p>
+                            Recognized for reliable delivery
+                            and customer support.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+<section class="team-section">
+
+    <!-- Heading -->
+    <div class="team-heading">
+        <span>OUR TEAM</span>
+        <h2>Meet The People Behind <strong>Flowerist</strong></h2>
+        <p>
+            Our passionate team works together with creativity,
+            dedication, and love to deliver beautiful floral experiences.
+        </p>
+    </div>
+
+
+    <div class="team-container">
+
+        <!-- Team Member 1 -->
+        <div class="team-card">
+
+            <div class="team-image">
+                <img src="./images/teamboy1.jpg" alt="Founder">
+            </div>
+
+            <div class="team-info">
+                <h3>Emma Wilson</h3>
+                <span>Founder & CEO</span>
+
+                <p>
+                    Leading Flowerist with a vision to spread
+                    happiness through beautiful flowers.
+                </p>
+
+                <div class="team-social">
+                    <a href="#">f</a>
+                    <a href="#">in</a>
+                    <a href="#">ig</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Team Member 2 -->
+        <div class="team-card">
+
+            <div class="team-image">
+                <img src="./images/women-1.jpg" alt="Florist">
+            </div>
+
+            <div class="team-info">
+
+                <h3>Sophia Miller</h3>
+                <span>Head Florist</span>
+
+                <p>
+                    Creates elegant flower arrangements
+                    with creativity and care.
+                </p>
+
+                <div class="team-social">
+                    <a href="#">f</a>
+                    <a href="#">in</a>
+                    <a href="#">ig</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Team Member 3 -->
+        <div class="team-card">
+
+            <div class="team-image">
+                <img src="./images/AI LinkedIn Headshot Generator _ Professional Profile Photo.jpg" alt="Manager">
+            </div>
+
+            <div class="team-info">
+
+                <h3>Olivia Brown</h3>
+                <span>Operations Manager</span>
+
+                <p>
+                    Ensures smooth operations and timely
+                    flower delivery services.
+                </p>
+
+                <div class="team-social">
+                    <a href="#">f</a>
+                    <a href="#">in</a>
+                    <a href="#">ig</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Team Member 4 -->
+        <div class="team-card">
+
+            <div class="team-image">
+                <img src="./images/Teamboy2.jpg" alt="Designer">
+            </div>
+
+            <div class="team-info">
+
+                <h3>James Anderson</h3>
+                <span>Creative Designer</span>
+
+                <p>
+                    Designs unique floral concepts for
+                    every special occasion.
+                </p>
+
+                <div class="team-social">
+                    <a href="#">f</a>
+                    <a href="#">in</a>
+                    <a href="#">ig</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+<section class="testimonials-section">
+
+    <!-- Heading -->
+    <div class="testimonials-heading">
+
+        <span>TESTIMONIALS</span>
+
+        <h2>
+            What Our <strong>Customers Say</strong>
+        </h2>
+
+        <p>
+            Our customers make every delivery meaningful.
+            Here are some of the beautiful experiences they
+            have shared with Flowerist.
+        </p>
+
+    </div>
+
+
+    <!-- Testimonials -->
+    <div class="testimonials-container">
+
+
+        <!-- Testimonial 1 -->
+
+        <div class="testimonial-card">
+
+            <div class="quote-icon">
+                <i class="fa-solid fa-quote-left"></i>
+            </div>
+
+            <div class="testimonial-rating">
+                ★★★★★
+            </div>
+
+            <p class="testimonial-text">
+                The flowers were absolutely beautiful and arrived
+                fresh and on time. The bouquet was even more
+                beautiful than I expected. My family loved it!
+            </p>
+
+            <div class="customer">
+
+                <img
+                    src="./images/team-1.jpg"
+                    alt="Sneha Reddy"
+                >
+
+                <div>
+                    <h3>Sneha Reddy</h3>
+                    <span>Happy Customer</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Testimonial 2 -->
+
+        <div class="testimonial-card">
+
+            <div class="quote-icon">
+                <i class="fa-solid fa-quote-left"></i>
+            </div>
+
+            <div class="testimonial-rating">
+                ★★★★★
+            </div>
+
+            <p class="testimonial-text">
+                I ordered a wedding flower arrangement from
+                Flowerist and it was stunning. The team understood
+                exactly what I wanted and delivered perfectly.
+            </p>
+
+            <div class="customer">
+
+                <img
+                    src="./images/team-2.jpg"
+                    alt="Kavya Varma"
+                >
+
+                <div>
+                    <h3>Rahul Sharma</h3>
+                    <span>Wedding Customer</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Testimonial 3 -->
+
+        <div class="testimonial-card">
+
+            <div class="quote-icon">
+                <i class="fa-solid fa-quote-left"></i>
+            </div>
+
+            <div class="testimonial-rating">
+                ★★★★★
+            </div>
+
+            <p class="testimonial-text">
+                Flowerist made my anniversary surprise very special.
+                The flowers were fresh, beautifully arranged, and
+                delivered exactly when I requested.
+            </p>
+
+            <div class="customer">
+
+                <img
+                    src="./images/team-3.webp"
+                    alt="Priya Nair"
+                >
+
+                <div>
+                    <h3>Priya Nair</h3>
+                    <span>Happy Customer</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="footer-section">
+
+    <div class="footer-container">
+
+        <!-- About -->
+        <div class="footer-box">
+
+            <h2 class="footer-logo">
+                🌸 Flowerist
+            </h2>
+
+            <p>
+                Bringing happiness, love, and beautiful moments
+                through fresh flowers delivered with care.
+            </p>
+
+            <div class="footer-social">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Quick Links -->
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Our Services</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+        </div>
+
+
+
+        <!-- Services -->
+        <div class="footer-box">
+
+            <h3>Our Services</h3>
+
+            <ul>
+                <li><a href="#">Flower Delivery</a></li>
+                <li><a href="#">Wedding Flowers</a></li>
+                <li><a href="#">Birthday Bouquets</a></li>
+                <li><a href="#">Corporate Gifts</a></li>
+                <li><a href="#">Custom Arrangements</a></li>
+            </ul>
+
+        </div>
+
+
+
+        <!-- Contact -->
+        <div class="footer-box">
+
+            <h3>Contact Us</h3>
+
+            <ul class="contact-list">
+
+                <li>
+                    <i class="fas fa-map-marker-alt"></i>
+                    Hyderabad, India
+                </li>
+
+
+                <li>
+                    <i class="fas fa-phone"></i>
+                    +91 98765 43210
+                </li>
+
+
+                <li>
+                    <i class="fas fa-envelope"></i>
+                    info@flowerist.com
+                </li>
+
+
+                <li>
+                    <i class="fas fa-clock"></i>
+                    Mon - Sun: 9AM - 9PM
+                </li>
+
+            </ul>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- Bottom Footer -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Flowerist. All Rights Reserved.
+        </p>
+
+    </div>
+
+
+</footer>
+
+
+<!-- Font Awesome Icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+
+
+
+ 
+
+
+
     
 </body>
 </html>

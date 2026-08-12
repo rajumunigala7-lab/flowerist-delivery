@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    
+<header class="header">
+ 
+    <!-- Logo -->
+    <a href="index.html" class="logo">
+        <img src="./images/ChatGPT Image Aug 10, 2026, 10_05_03 AM.png" alt="StayEase Logo">
+       
+    </a>
+ 
+    <!-- Navigation -->
+    <nav class="navbar">
+ 
+        <a href="index.html" class="active">Home</a>
+ 
+        <a href="about.html">About</a>
+ 
+        <a href="services.html">services</a>
+ 
+        <a href="blogs.html">Blogs</a>
+ 
+       
+ 
+        <a href="contact.html">Contact</a>
+ 
+    </nav>
+ 
+    <!-- Right Side Buttons -->
+ 
+    <div class="header-right">
+ 
+        <!-- RTL / LTR -->
+ 
+        <button id="rtlBtn" title="Change Direction">
+            <i class="fa-solid fa-language"></i>
+            <span>RTL</span>
+        </button>
+ 
+        <!-- Dark Mode -->
+ 
+        <button id="themeBtn" title="Dark Mode">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+ 
+        <!-- Login -->
+ 
+       
+ 
+        <!-- Book Now -->
+ 
+        <a href="booking.html" class="book-btn">
+            Book Now
+        </a>
+ 
+    </div>
+    </header>
+   
+<script>
+const themeBtn = document.getElementById("themeBtn");
+const rtlBtn = document.getElementById("rtlBtn");
+ 
+// ===============================
+// Restore Saved Theme
+// ===============================
+ 
+const savedTheme = localStorage.getItem("theme");
+ 
+if (savedTheme === "dark") {
+    document.body.classList.add("dark");
+    themeBtn.innerHTML = '<i class="fa-solid fa-sun"></i>';
+} else {
+    document.body.classList.remove("dark");
+    themeBtn.innerHTML = '<i class="fa-solid fa-moon"></i>';
+}
+ 
+// ===============================
+// Restore Saved Direction
+// ===============================
+ 
+const savedDirection = localStorage.getItem("direction");
+ 
+if (savedDirection === "rtl") {
+ 
+    document.documentElement.setAttribute("dir", "rtl");
+ 
+    rtlBtn.innerHTML = `
+        <i class="fa-solid fa-language"></i>
+        <span>LTR</span>
+    `;
+ 
+} else {
+ 
+    document.documentElement.setAttribute("dir", "ltr");
+ 
+    rtlBtn.innerHTML = `
+        <i class="fa-solid fa-language"></i>
+        <span>RTL</span>
+    `;
+}
+ 
+// ===============================
+// Dark / Light Mode
+// ===============================
+ 
+themeBtn.addEventListener("click", () => {
+ 
+    document.body.classList.toggle("dark");
+ 
+    if (document.body.classList.contains("dark")) {
+ 
+        themeBtn.innerHTML = '<i class="fa-solid fa-sun"></i>';
+ 
+        localStorage.setItem("theme", "dark");
+ 
+    } else {
+ 
+        themeBtn.innerHTML = '<i class="fa-solid fa-moon"></i>';
+ 
+        localStorage.setItem("theme", "light");
+    }
+ 
+});
+ 
+// ===============================
+// RTL / LTR
+// ===============================
+ 
+rtlBtn.addEventListener("click", () => {
+ 
+    if (document.documentElement.getAttribute("dir") === "ltr") {
+ 
+        document.documentElement.setAttribute("dir", "rtl");
+ 
+        rtlBtn.innerHTML = `
+            <i class="fa-solid fa-language"></i>
+            <span>LTR</span>
+        `;
+ 
+        localStorage.setItem("direction", "rtl");
+ 
+    } else {
+ 
+        document.documentElement.setAttribute("dir", "ltr");
+ 
+        rtlBtn.innerHTML = `
+            <i class="fa-solid fa-language"></i>
+            <span>RTL</span>
+        `;
+ 
+        localStorage.setItem("direction", "ltr");
+    }
+ 
+});
+ 
+ 
+</script>
+
+
+<section class="contact-page-banner">
+
+    <div class="contact-banner-overlay"></div>
+
+    <div class="contact-banner-content">
+
+        <span>GET IN TOUCH</span>
+
+        <h1>
+            Contact <strong>Us</strong>
+        </h1>
+
+        <p>
+            Have a question, special request, or flower order?
+            We are always happy to hear from you and help make
+            your moments more beautiful.
+        </p>
+
+        <div class="contact-breadcrumb">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <span>
+                Contact
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- Decorative Flowers -->
+
+    <div class="contact-banner-flower contact-flower-left">
+        🌸
+    </div>
+
+    <div class="contact-banner-flower contact-flower-right">
+        🌷
+    </div>
+
+    <div class="contact-banner-flower contact-flower-bottom">
+        🌼
+    </div>
+
+</section>
+
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<section class="contact-section">
+
+
+    <!-- Heading -->
+
+    <div class="contact-heading">
+
+        <span>CONTACT US</span>
+
+        <h2>
+            Get In Touch With <strong>Flowerist</strong>
+        </h2>
+
+        <p>
+            Have questions or want to order beautiful flowers?
+            Our team is always ready to help you.
+        </p>
+
+    </div>
+
+
+
+    <div class="contact-container">
+
+
+        <!-- Contact Information -->
+
+        <div class="contact-info">
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div>
+                    <h3>Our Location</h3>
+
+                    <p>
+                        Hyderabad, Telangana, India
+                    </p>
+                </div>
+
+            </div>
+
+
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <div>
+                    <h3>Phone Number</h3>
+
+                    <p>
+                        +91 98765 43210
+                    </p>
+                </div>
+
+            </div>
+
+
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <div>
+                    <h3>Email Address</h3>
+
+                    <p>
+                        info@flowerist.com
+                    </p>
+                </div>
+
+            </div>
+
+
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+                <div>
+                    <h3>Working Hours</h3>
+
+                    <p>
+                        Mon - Sun : 9:00 AM - 9:00 PM
+                    </p>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+
+
+        <!-- Contact Form -->
+
+        <div class="contact-form">
+
+
+            <h3>
+                Send Us A Message
+            </h3>
+
+
+            <form>
+
+
+                <div class="input-box">
+
+                    <input type="text" placeholder="Your Name">
+
+                </div>
+
+
+                <div class="input-box">
+
+                    <input type="email" placeholder="Your Email">
+
+                </div>
+
+
+                <div class="input-box">
+
+                    <input type="text" placeholder="Subject">
+
+                </div>
+
+
+                <div class="input-box">
+
+                    <textarea placeholder="Your Message"></textarea>
+
+                </div>
+
+
+                <button type="submit">
+                    Send Message 💐
+                </button>
+
+
+            </form>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <!-- Map -->
+
+    <div class="contact-map">
+
+        <iframe
+        src="https://maps.google.com/maps?q=Hyderabad&t=&z=13&ie=UTF8&iwloc=&output=embed">
+        </iframe>
+
+    </div>
+
+
+
+</section>
+
+
+
+<!-- Font Awesome -->
+<link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
