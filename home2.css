@@ -1,6 +1,5 @@
  
 /* ================= GENERAL ================= */
- 
 *{
     margin:0;
     padding:0;
@@ -374,10 +373,11 @@ html[dir="rtl"] .header-right{
     height:70vh;
     background:
     linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
-    url("./images/imagesflower-frame.jpg.jpg");
+    url("./images/backgroungpic.jpg");
     background-size:cover;
     background-position:center;
     background-repeat:no-repeat;
+  
  
     display:flex;
     justify-content:center;
@@ -3483,7 +3483,7 @@ html[dir="rtl"] .header-right{
 
 .footer-box p {
 
-    color:white;
+    color:#fdf9f9;
     line-height:1.8;
     font-size:15px;
 
@@ -3536,7 +3536,7 @@ html[dir="rtl"] .header-right{
 
 .footer-box ul li a {
 
-    color:#ccc;
+    color:#fdf9f9;
     text-decoration:none;
     transition:.3s;
 
@@ -3545,7 +3545,7 @@ html[dir="rtl"] .header-right{
 
 .footer-box ul li a:hover {
 
-    color:white;
+    color:#fdf9f9;
     padding-left:8px;
 
 }
@@ -3568,8 +3568,8 @@ html[dir="rtl"] .header-right{
     width:40px;
     height:40px;
     border-radius:50%;
-    background:#e75480;
-    color:white;
+    background:white;
+    color:#e75480;
     display:flex;
     align-items:center;
     justify-content:center;
@@ -3602,7 +3602,7 @@ html[dir="rtl"] .header-right{
 
 .contact-list i {
 
-    color:white;
+    color:#fdf9f9;
     width:20px;
 
 }
@@ -3624,7 +3624,7 @@ html[dir="rtl"] .header-right{
 .footer-bottom p {
 
     margin:0;
-    color:white;
+    color:#fdf9f9;
     font-size:14px;
 
 }
@@ -3660,4 +3660,316 @@ html[dir="rtl"] .header-right{
 
     }
  
+}
+
+
+/* =========================================================
+   WHOLE PAGE LIGHT / DARK MODE
+   Place at the end so it overrides the existing light styles.
+   ========================================================= */
+
+/* LIGHT THEME */
+:root {
+    --page-bg: #ffffff;
+    --section-bg: #fff8fb;
+    --card-bg: #ffffff;
+    --soft-bg: #fff0f5;
+    --text-main: #302b2e;
+    --text-body: #666666;
+    --text-muted: #777777;
+    --border: #f0dce3;
+    --header-bg: #d63b69;
+}
+
+html,
+body {
+    background: var(--page-bg);
+    color: var(--text-main);
+    transition: background-color .35s ease, color .35s ease;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.about-section,
+.testimonials-section {
+    background: var(--page-bg);
+}
+
+.flower-services,
+.properties-section,
+.team-section {
+    background: var(--section-bg);
+}
+
+.about-experience,
+.banner-offer,
+.property-card,
+.team-card,
+.testimonial-card,
+.flower-service-card {
+    background: var(--card-bg);
+    border-color: var(--border);
+}
+
+.about-image::before,
+.about-feature-icon,
+.property-icon,
+.flower-service-icon,
+.quote-icon {
+    background: var(--soft-bg);
+}
+
+.about-content h2,
+.properties-heading h2,
+.property-card h3,
+.team-heading h2,
+.team-content h3,
+.testimonials-heading h2,
+.customer h3,
+.services-header h2,
+.flower-service-card h3,
+.banner-content h1,
+.banner-offer h3 {
+    color: var(--text-main);
+}
+
+.about-content > p,
+.properties-heading p,
+.property-card p,
+.team-heading p,
+.team-content p,
+.testimonial-text,
+.services-header p,
+.flower-service-card p,
+.banner-content > p,
+.banner-offer p,
+.about-experience span {
+    color: var(--text-body);
+}
+
+/* DARK THEME */
+html:has(body.dark),
+body.dark {
+    --page-bg: #0b1120;
+    --section-bg: #111827;
+    --card-bg: #182235;
+    --soft-bg: #242f43;
+    --text-main: #f8fafc;
+    --text-body: #cbd5e1;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --header-bg: #080b12;
+}
+
+body.dark {
+    background: var(--page-bg);
+    color: var(--text-main);
+}
+
+/* Header + navigation */
+body.dark .header {
+    background: var(--header-bg);
+    box-shadow: 0 5px 20px rgba(0,0,0,.45);
+}
+
+body.dark .nav-links a,
+body.dark .nav-link li a {
+    color: #f8fafc;
+}
+
+body.dark .nav-links a:hover,
+body.dark .nav-link li a:hover {
+    color: #e86b89;
+}
+
+body.dark .dropdown-menu {
+    background: #111827;
+    border-color: #334155;
+}
+
+body.dark .dropdown-menu li a {
+    color: #f8fafc;
+}
+
+body.dark .dropdown-menu li a:hover {
+    background: #e86b89;
+    color: #fff;
+}
+
+/* Buttons */
+body.dark #themeBtn,
+body.dark #rtlBtn {
+    background: #e86b89;
+    color: #fff;
+}
+
+body.dark .login-btn,
+body.dark .book-btn {
+    background: #f8fafc;
+    color: #111827;
+}
+
+body.dark .login-btn:hover,
+body.dark .book-btn:hover {
+    background: #e86b89;
+    color: #fff;
+}
+
+body.dark .action-buttons button {
+    background: transparent;
+    color: #e86b89;
+    border-color: #e86b89;
+}
+
+body.dark .action-buttons button:hover,
+body.dark .action-buttons button:last-child {
+    background: #e86b89;
+    color: #fff;
+}
+
+/* Hero / banner */
+body.dark .flower-banner {
+    background:
+        linear-gradient(rgba(11,17,32,.76), rgba(11,17,32,.76)),
+        url("./images/sunflower.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+body.dark .flower-banner::before {
+    background: #1c2638;
+}
+
+body.dark .flower-banner::after {
+    background: #172235;
+}
+
+body.dark .banner-content h1 {
+    color: #f8fafc;
+}
+
+body.dark .banner-content p,
+body.dark .banner-feature {
+    color: #cbd5e1;
+}
+
+body.dark .secondary-btn {
+    background: #182235;
+    color: #e86b89;
+    border-color: #475569;
+}
+
+body.dark .secondary-btn:hover {
+    background: #e86b89;
+    color: #fff;
+}
+
+body.dark .banner-offer {
+    background: rgba(24,34,53,.95);
+    border-color: #2a374d;
+    box-shadow: 0 20px 50px rgba(0,0,0,.4);
+}
+
+body.dark .banner-offer p {
+    color: #cbd5e1;
+}
+
+/* About */
+body.dark .about-section,
+body.dark .testimonials-section {
+    background: var(--page-bg);
+}
+
+body.dark .about-image::before {
+    background: #1e293b;
+}
+
+body.dark .about-experience {
+    background: var(--card-bg);
+    box-shadow: 0 12px 35px rgba(0,0,0,.4);
+}
+
+body.dark .about-content > p,
+body.dark .about-feature p,
+body.dark .about-experience span {
+    color: #cbd5e1;
+}
+
+body.dark .about-feature h3 {
+    color: #f8fafc;
+}
+
+/* Properties */
+body.dark .properties-section,
+body.dark .team-section,
+body.dark .flower-services {
+    background: var(--section-bg);
+}
+
+body.dark .property-card,
+body.dark .team-card,
+body.dark .testimonial-card,
+body.dark .flower-service-card {
+    background: var(--card-bg);
+    border-color: var(--border);
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+body.dark .property-card p,
+body.dark .team-heading p,
+body.dark .team-content p,
+body.dark .testimonial-text,
+body.dark .services-header p,
+body.dark .flower-service-card p {
+    color: #cbd5e1;
+}
+
+body.dark .property-number,
+body.dark .service-number {
+    color: #475569;
+}
+
+body.dark .team-social a {
+    background: #f8fafc;
+    color: #d63b69;
+}
+
+body.dark .customer {
+    border-top-color: var(--border);
+}
+
+body.dark .customer img {
+    border-color: var(--card-bg);
+}
+
+/* Footer */
+body.dark .footer-section {
+    background: #080b12;
+}
+
+body.dark .footer-bottom {
+    border-top-color: rgba(255,255,255,.12);
+}
+
+/* Smooth theme transition */
+.header,
+.about-section,
+.properties-section,
+.team-section,
+.testimonials-section,
+.flower-services,
+.property-card,
+.team-card,
+.testimonial-card,
+.flower-service-card,
+.banner-offer,
+.about-experience,
+.dropdown-menu {
+    transition:
+        background-color .35s ease,
+        color .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
 }

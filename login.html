@@ -1,0 +1,276 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Flowerist delivery</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <section class="login-page">
+
+        <div class="login-overlay"></div>
+
+        <div class="login-container">
+
+            <!-- Left Content -->
+            <div class="login-info">
+
+                <span class="login-label">
+                    <i class="fa-solid fa-seedling"></i>
+                    WELCOME BACK
+                </span>
+
+                <h1>
+                    Let Your Moments
+                    <strong>Bloom Beautifully</strong>
+                </h1>
+
+                <p>
+                    Sign in to discover beautiful flowers, manage your
+                    orders, and make every special moment unforgettable.
+                </p>
+
+                <div class="login-features">
+
+                    <div class="login-feature">
+                        <i class="fa-solid fa-leaf"></i>
+                        <span>Fresh Flowers</span>
+                    </div>
+
+                    <div class="login-feature">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <span>Fast Delivery</span>
+                    </div>
+
+                    <div class="login-feature">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Made With Love</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Login Card -->
+            <div class="login-card">
+
+                <div class="login-card-header">
+
+                    <div class="login-icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <h2>Welcome Back</h2>
+
+                    <p>
+                        Login to your account
+                    </p>
+
+                </div>
+
+
+                <formid="loginForm">
+
+                    <!-- Email -->
+                    
+                    <div class="input-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="Enter your email"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="input-group">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Enter your password"
+                                required
+                            >
+
+                            <i class="fa-regular fa-eye password-eye"></i>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Remember / Forgot -->
+                    <div class="login-options">
+
+                        <label class="remember">
+
+                            <input type="checkbox">
+
+                            <span>Remember me</span>
+
+                        </label>
+
+                        <a href="#">
+                            Forgot Password?
+                        </a>
+
+                    </div>
+
+
+                    <!-- Login Button -->
+                    <button type="submit" class="login-btn">
+
+                        Login
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+
+                <!-- Register -->
+                <div class="register-text">
+
+                    Don't have an account?
+
+                    <a href="#">
+                        Create Account
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Decorative Flowers -->
+        <div class="flower flower-1">🌸</div>
+        <div class="flower flower-2">🌷</div>
+        <div class="flower flower-3">🌼</div>
+        <div class="flower flower-4">🌺</div>
+
+
+   <script>
+  
+
+        const loginForm =
+            document.getElementById("loginForm");
+
+
+        loginForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const email =
+                document.getElementById("email").value.trim();
+
+            const password =
+                document.getElementById("password").value.trim();
+
+
+            const correctEmail =
+                "admin@gmail.com";
+
+            const correctPassword =
+                "123456";
+
+
+            if (
+                email === correctEmail &&
+                password === correctPassword
+            ) {
+
+                alert("Login successful! 🌸");
+
+                window.location.href =
+                    "index.html";
+
+            } else {
+
+                alert("Invalid email or password!");
+
+            }
+
+        });
+
+
+        // Show / Hide Password
+
+        const togglePassword =
+            document.getElementById("togglePassword");
+
+        const passwordInput =
+            document.getElementById("password");
+
+
+        togglePassword.addEventListener("click", function() {
+
+            if (passwordInput.type === "password") {
+
+                passwordInput.type = "text";
+
+                togglePassword.classList.remove(
+                    "fa-eye"
+                );
+
+                togglePassword.classList.add(
+                    "fa-eye-slash"
+                );
+
+            } else {
+
+                passwordInput.type = "password";
+
+                togglePassword.classList.remove(
+                    "fa-eye-slash"
+                );
+
+                togglePassword.classList.add(
+                    "fa-eye"
+                );
+
+            }
+
+        });
+
+    </script>
+    </section>
+    
+    
+
+</body>
+</html>
+    

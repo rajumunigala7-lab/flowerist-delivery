@@ -263,7 +263,7 @@ body.dark{
 }
  
 body.dark .header{
-    background:#D65B78;
+    background:black;
 }
  
 body.dark .nav-links a{
@@ -327,7 +327,7 @@ html[dir="rtl"] .header-right{
  
 .logo img{
  
-    width:150px;
+    width:120px;
  
 }
  
@@ -373,6 +373,7 @@ html[dir="rtl"] .header-right{
     background-size:cover;
     background-position:center;
     background-repeat:no-repeat;
+   
  
     display:flex;
     justify-content:center;
@@ -953,7 +954,37 @@ html[dir="rtl"] .header-right{
 }
 
 
-/* ================================= FLOWER BANNER ================================= */ .flower-banner { position: relative; min-height: 650px; display: flex; align-items: center; overflow: hidden; background: linear-gradient( 110deg, #fff7f8, #ffeef2 ); padding: 80px 0; } /* ================================= OVERLAY ================================= */ .banner-overlay { position: absolute; inset: 0; background: radial-gradient( circle at 80% 30%, rgba(255, 255, 255, 0.8), transparent 35% ); pointer-events: none; } /* ================================= CONTAINER ================================= */ .banner-container { position: relative; z-index: 2; width: 90%; max-width: 1200px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 60px; } /* ================================= CONTENT ================================= */ .banner-content { max-width: 700px; } .banner-label { display: inline-block; margin-bottom: 18px; color: #d65b78; font-size: 13px; font-weight: 700; letter-spacing: 2px; } /* ================================= HEADING ================================= */ .banner-content h1 { margin: 0 0 20px; color: #333; font-size: 55px; font-weight: 400; line-height: 1.15; } .banner-content h1 strong { display: block; color: #d65b78; font-weight: 700; } /* ================================= DESCRIPTION ================================= */ .banner-content > p { max-width: 600px; margin: 0 0 30px; color: #777; font-size: 16px; line-height: 1.8; } /* ================================= BUTTONS ================================= */ .banner-buttons { display: flex; align-items: center; gap: 15px; margin-bottom: 35px; } .banner-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 25px; border-radius: 30px; font-size: 14px; font-weight: 600; text-decoration: none; transition: all 0.3s ease; } /* Primary Button */ .primary-btn { background: #d65b78; color: #fff; box-shadow: 0 8px 20px rgba(214, 91, 120, 0.25); } .primary-btn:hover { background: #b94462; transform: translateY(-3px); } /* Secondary Button */ .secondary-btn { color: #d65b78; background: #fff; border: 1px solid #e8b9c5; } .secondary-btn:hover { background: #d65b78; color: #fff; transform: translateY(-3px); } /* ================================= SMALL FEATURES ================================= */ .banner-features { display: flex; align-items: center; gap: 30px; } .banner-feature { display: flex; align-items: center; gap: 10px; color: #555; font-size: 13px; font-weight: 600; } /* Feature Images */ .feature-image { width: 42px; height: 42px; border-radius: 50%; overflow: hidden; flex-shrink: 0; border: 3px solid #fff; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); } .feature-image img { width: 100%; height: 100%; object-fit: cover; display: block; } /* ================================= OFFER CARD ================================= */ .banner-offer { position: relative; width: 250px; min-width: 250px; padding: 30px 25px; text-align: center; background: rgba(255, 255, 255, 0.92); border-radius: 25px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.10); backdrop-filter: blur(10px); transition: 0.3s ease; } .banner-offer:hover { transform: translateY(-8px); } /* Offer Image */ .offer-flower { width: 100px; height: 100px; margin: 0 auto 15px; border-radius: 50%; overflow: hidden; box-shadow: 0 8px 20px rgba(214, 91, 120, 0.20); } .offer-flower img { width: 100%; height: 100%; display: block; object-fit: cover; } /* Offer Label */ .banner-offer > span { color: #d65b78; font-size: 11px; font-weight: 700; letter-spacing: 2px; } /* Offer Heading */ .banner-offer h3 { margin: 8px 0; color: #333; font-size: 38px; } /* Offer Text */ .banner-offer p { margin: 0 0 18px; color: #777; font-size: 13px; } /* Offer Link */ .banner-offer a { display: inline-block; padding: 10px 20px; background: #d65b78; color: #fff; border-radius: 25px; text-decoration: none; font-size: 13px; font-weight: 600; transition: 0.3s ease; } .banner-offer a:hover { background: #b94462; } /* ================================= DECORATIVE FLOWERS ================================= */ .banner-decoration { position: absolute; z-index: 1; pointer-events: none; } .banner-decoration img { width: 100%; display: block; object-fit: contain; } /* Flower 1 */ .flower-one { width: 120px; left: 3%; bottom: 5%; transform: rotate(-15deg); } /* Flower 2 */ .flower-two { width: 100px; right: 30%; top: 5%; transform: rotate(15deg); } /* Flower 3 */ .flower-three { width: 130px; right: 3%; bottom: 5%; transform: rotate(10deg); } /* ================================= TABLET ================================= */ @media (max-width: 992px) { .flower-banner { padding: 70px 0; } .banner-container { gap: 30px; } .banner-content h1 { font-size: 43px; } .banner-offer { width: 210px; min-width: 210px; } .banner-features { gap: 18px; } .banner-feature { font-size: 12px; } .flower-one { width: 80px; } .flower-two { width: 70px; } .flower-three { width: 90px; } } /* ================================= MOBILE ================================= */ @media (max-width: 768px) { .flower-banner { padding: 70px 0; text-align: center; } .banner-container { width: 92%; flex-direction: column; gap: 45px; } .banner-content { max-width: 100%; } .banner-content h1 { font-size: 38px; } .banner-content > p { font-size: 14px; } /* Buttons */ .banner-buttons { justify-content: center; flex-wrap: wrap; } /* Features */ .banner-features { justify-content: center; flex-wrap: wrap; gap: 15px 25px; } /* Offer */ .banner-offer { width: 220px; min-width: 220px; } /* Decorations */ .flower-one { width: 60px; left: 0; bottom: 1%; } .flower-two { width: 55px; right: 5%; top: 2%; } .flower-three { width: 65px; right: 0; bottom: 2%; } } /* ================================= SMALL MOBILE ================================= */ @media (max-width: 480px) { .flower-banner { padding: 55px 0; } .banner-label { font-size: 10px; letter-spacing: 1.5px; } .banner-content h1 { font-size: 31px; } .banner-content > p { font-size: 13px; line-height: 1.7; } .banner-buttons { flex-direction: column; } .banner-btn { width: 100%; max-width: 230px; } .banner-features { flex-direction: column; align-items: flex-start; width: max-content; margin: auto; } .banner-offer { width: 200px; min-width: 200px; } .offer-flower { width: 80px; height: 80px; } .banner-offer h3 { font-size: 32px; } }
+/* ================================= FLOWER BANNER ================================= */
+ .flower-banner { position: relative; 
+    min-height: 650px; 
+    display: flex; 
+    align-items: center; 
+    overflow: hidden; 
+    background: linear-gradient( 110deg, #fff7f8, #ffeef2 );
+    background-image: url(./images/sunflower.jpg);
+    background-size: cover;
+    background-position: center;
+   
+     padding: 80px 0; }
+  /* ================================= OVERLAY ================================= */ 
+  .banner-overlay { position: absolute;
+     inset: 0;
+      background: radial-gradient( circle at 80% 30%, rgba(255, 255, 255, 0.8), transparent 35% ); pointer-events: none; 
+    } /* ================================= CONTAINER ================================= */
+     .banner-container { position: relative; z-index: 2;
+         width: 90%;
+          max-width: 1200px;
+           margin: auto;
+            display: flex;
+             align-items: center;
+              justify-content: space-between; 
+              gap: 60px;
+             }
+              /* ================================= CONTENT ================================= */
+              .banner-content { max-width: 700px; } .banner-label { display: inline-block; margin-bottom: 18px; color: #d65b78; font-size: 13px; font-weight: 700; letter-spacing: 2px; }
+               /* ================================= HEADING ================================= */ 
+               .banner-content h1 { margin: 0 0 20px; color: #333; font-size: 55px; font-weight: 400; line-height: 1.15; } .banner-content h1 strong { display: block; color: #d65b78; font-weight: 700; } /* ================================= DESCRIPTION ================================= */ .banner-content > p { max-width: 600px; margin: 0 0 30px; color: #777; font-size: 16px; line-height: 1.8; } /* ================================= BUTTONS ================================= */ .banner-buttons { display: flex; align-items: center; gap: 15px; margin-bottom: 35px; } .banner-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 25px; border-radius: 30px; font-size: 14px; font-weight: 600; text-decoration: none; transition: all 0.3s ease; } /* Primary Button */ .primary-btn { background: #d65b78; color: #fff; box-shadow: 0 8px 20px rgba(214, 91, 120, 0.25); } .primary-btn:hover { background: #b94462; transform: translateY(-3px); } /* Secondary Button */ .secondary-btn { color: #d65b78; background: #fff; border: 1px solid #e8b9c5; } .secondary-btn:hover { background: #d65b78; color: #fff; transform: translateY(-3px); } /* ================================= SMALL FEATURES ================================= */ .banner-features { display: flex; align-items: center; gap: 30px; } .banner-feature { display: flex; align-items: center; gap: 10px; color: #555; font-size: 13px; font-weight: 600; } /* Feature Images */ .feature-image { width: 42px; height: 42px; border-radius: 50%; overflow: hidden; flex-shrink: 0; border: 3px solid #fff; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); } .feature-image img { width: 100%; height: 100%; object-fit: cover; display: block; } /* ================================= OFFER CARD ================================= */
+             .banner-offer { position: relative; width: 250px; min-width: 250px; padding: 30px 25px; text-align: center; background: rgba(255, 255, 255, 0.92); border-radius: 25px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.10); backdrop-filter: blur(10px); transition: 0.3s ease; } .banner-offer:hover { transform: translateY(-8px); } /* Offer Image */ .offer-flower { width: 100px; height: 100px; margin: 0 auto 15px; border-radius: 50%; overflow: hidden; box-shadow: 0 8px 20px rgba(214, 91, 120, 0.20); } .offer-flower img { width: 100%; height: 100%; display: block; object-fit: cover; } /* Offer Label */ .banner-offer > span { color: #d65b78; font-size: 11px; font-weight: 700; letter-spacing: 2px; } /* Offer Heading */ .banner-offer h3 { margin: 8px 0; color: #333; font-size: 38px; } /* Offer Text */ .banner-offer p { margin: 0 0 18px; color: #777; font-size: 13px; } /* Offer Link */ .banner-offer a { display: inline-block; padding: 10px 20px; background: #d65b78; color: #fff; border-radius: 25px; text-decoration: none; font-size: 13px; font-weight: 600; transition: 0.3s ease; } .banner-offer a:hover { background: #b94462; } /* ================================= DECORATIVE FLOWERS ================================= */ .banner-decoration { position: absolute; z-index: 1; pointer-events: none; } .banner-decoration img { width: 100%; display: block; object-fit: contain; } /* Flower 1 */ .flower-one { width: 120px; left: 3%; bottom: 5%; transform: rotate(-15deg); } /* Flower 2 */ .flower-two { width: 100px; right: 30%; top: 5%; transform: rotate(15deg); } /* Flower 3 */ .flower-three { width: 130px; right: 3%; bottom: 5%; transform: rotate(10deg); } /* ================================= TABLET ================================= */ @media (max-width: 992px) { .flower-banner { padding: 70px 0; } .banner-container { gap: 30px; } .banner-content h1 { font-size: 43px; } .banner-offer { width: 210px; min-width: 210px; } .banner-features { gap: 18px; } .banner-feature { font-size: 12px; } .flower-one { width: 80px; } .flower-two { width: 70px; } .flower-three { width: 90px; } } /* ================================= MOBILE ================================= */ @media (max-width: 768px) { .flower-banner { padding: 70px 0; text-align: center; } .banner-container { width: 92%; flex-direction: column; gap: 45px; } .banner-content { max-width: 100%; } .banner-content h1 { font-size: 38px; } .banner-content > p { font-size: 14px; } /* Buttons */ .banner-buttons { justify-content: center; flex-wrap: wrap; } /* Features */ .banner-features { justify-content: center; flex-wrap: wrap; gap: 15px 25px; } /* Offer */ .banner-offer { width: 220px; min-width: 220px; } /* Decorations */ .flower-one { width: 60px; left: 0; bottom: 1%; } .flower-two { width: 55px; right: 5%; top: 2%; } .flower-three { width: 65px; right: 0; bottom: 2%; } } /* ================================= SMALL MOBILE ================================= */ @media (max-width: 480px) { .flower-banner { padding: 55px 0; } .banner-label { font-size: 10px; letter-spacing: 1.5px; } .banner-content h1 { font-size: 31px; } .banner-content > p { font-size: 13px; line-height: 1.7; } .banner-buttons { flex-direction: column; } .banner-btn { width: 100%; max-width: 230px; } .banner-features { flex-direction: column; align-items: flex-start; width: max-content; margin: auto; } .banner-offer { width: 200px; min-width: 200px; } .offer-flower { width: 80px; height: 80px; } .banner-offer h3 { font-size: 32px; } }
 
 
 
@@ -2302,8 +2333,8 @@ html[dir="rtl"] .header-right{
     width:40px;
     height:40px;
     border-radius:50%;
-    background:#e75480;
-    color:white;
+    background:white;
+    color:#e75480;
     display:flex;
     align-items:center;
     justify-content:center;
@@ -2691,3 +2722,418 @@ html[dir="rtl"] .header-right{
     }
 }
 
+
+/* =========================================================
+   COMPLETE LIGHT / DARK MODE OVERRIDES
+   Add this block at the VERY END of the CSS file.
+   The existing #themeBtn + body.dark toggle can now theme
+   the entire page instead of only the body/header.
+   ========================================================= */
+
+:root {
+    --page-bg: #ffffff;
+    --section-bg: #fff8fb;
+    --card-bg: #ffffff;
+    --soft-bg: #fff0f5;
+    --text-main: #302b2e;
+    --text-body: #666666;
+    --text-muted: #777777;
+    --border: #f3dfe5;
+    --header-bg: #D65B78;
+    --pink: #D65B78;
+    --pink-dark: #b94462;
+    --shadow: rgba(60, 30, 45, 0.10);
+}
+
+/* ---------- LIGHT MODE ---------- */
+html,
+body {
+    background: var(--page-bg);
+    color: var(--text-main);
+    transition: background-color .35s ease, color .35s ease;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.header {
+    background: var(--header-bg);
+}
+
+.about-section,
+.testimonials-section {
+    background: var(--page-bg);
+}
+
+.properties-section,
+.team-section {
+    background: var(--section-bg);
+}
+
+.flower-services {
+    background: #fff8fa;
+}
+
+.property-card,
+.team-card,
+.flower-service-card {
+    background: var(--card-bg);
+    border-color: var(--border);
+}
+
+.testimonial-card {
+    background: var(--section-bg);
+    border-color: var(--border);
+}
+
+.about-experience,
+.banner-offer {
+    background: var(--card-bg);
+}
+
+.about-image::before,
+.property-card::before,
+.about-feature-icon,
+.property-icon,
+.flower-service-icon {
+    background: var(--soft-bg);
+}
+
+.about-content h2,
+.properties-heading h2,
+.property-card h3,
+.team-heading h2,
+.team-content h3,
+.testimonials-heading h2,
+.customer h3,
+.services-header h2,
+.flower-service-card h3,
+.banner-content h1,
+.banner-offer h3 {
+    color: var(--text-main);
+}
+
+.about-content > p,
+.properties-heading p,
+.property-card p,
+.team-heading p,
+.team-content p,
+.testimonial-text,
+.services-header p,
+.flower-service-card p,
+.banner-content > p,
+.banner-offer p {
+    color: var(--text-body);
+}
+
+
+/* ---------- DARK MODE: WHOLE PAGE ---------- */
+html:has(body.dark),
+body.dark {
+    --page-bg: #0b1120;
+    --section-bg: #111827;
+    --card-bg: #182235;
+    --soft-bg: #242f43;
+    --text-main: #f8fafc;
+    --text-body: #cbd5e1;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --header-bg: #080b12;
+    --pink: #e86b89;
+    --pink-dark: #d65378;
+    --shadow: rgba(0, 0, 0, 0.35);
+}
+
+body.dark {
+    background: var(--page-bg);
+    color: var(--text-main);
+}
+
+/* Header + navigation */
+body.dark .header {
+    background: var(--header-bg);
+    box-shadow: 0 5px 20px rgba(0,0,0,.45);
+}
+
+body.dark .nav-links a,
+body.dark .nav-link li a {
+    color: #f8fafc;
+}
+
+body.dark .nav-links a:hover,
+body.dark .nav-link li a:hover {
+    color: var(--pink);
+}
+
+body.dark .dropdown-menu,
+body.dark .dropdown-content {
+    background: #111827;
+    border-color: #334155;
+}
+
+body.dark .dropdown-menu li a,
+body.dark .dropdown-content a {
+    color: #f8fafc;
+}
+
+body.dark .dropdown-menu li a:hover,
+body.dark .dropdown-content a:hover {
+    background: var(--pink);
+    color: #fff;
+}
+
+body.dark .navbar {
+    background: #080b12;
+}
+
+/* Hero/banner */
+body.dark .flower-banner {
+    background:
+        linear-gradient(rgba(11,17,32,.72), rgba(11,17,32,.72)),
+        url(./images/sunflower.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+body.dark .banner-overlay {
+    background: radial-gradient(
+        circle at 80% 30%,
+        rgba(232,107,137,.18),
+        transparent 38%
+    );
+}
+
+body.dark .banner-content h1,
+body.dark .banner-content h1 strong,
+body.dark .banner-content p,
+body.dark .banner-feature {
+    color: var(--text-main);
+}
+
+body.dark .banner-content > p {
+    color: var(--text-body);
+}
+
+body.dark .secondary-btn {
+    background: var(--card-bg);
+    color: var(--pink);
+    border-color: #475569;
+}
+
+body.dark .secondary-btn:hover {
+    background: var(--pink);
+    color: #fff;
+}
+
+body.dark .banner-offer {
+    background: rgba(24,34,53,.94);
+    border-color: #334155;
+    box-shadow: 0 20px 50px rgba(0,0,0,.35);
+}
+
+body.dark .banner-offer h3 {
+    color: var(--pink);
+}
+
+body.dark .banner-offer p {
+    color: var(--text-body);
+}
+
+/* About */
+body.dark .about-section {
+    background: var(--page-bg);
+}
+
+body.dark .about-image::before {
+    background: #1e293b;
+}
+
+body.dark .about-image img {
+    box-shadow: 0 18px 45px rgba(0,0,0,.40);
+}
+
+body.dark .about-experience {
+    background: var(--card-bg);
+    box-shadow: 0 12px 35px rgba(0,0,0,.40);
+}
+
+body.dark .about-experience span,
+body.dark .about-content > p,
+body.dark .about-feature p {
+    color: var(--text-body);
+}
+
+body.dark .about-feature h3 {
+    color: var(--text-main);
+}
+
+body.dark .about-feature-icon {
+    background: var(--soft-bg);
+}
+
+/* Properties */
+body.dark .properties-section {
+    background: var(--section-bg);
+}
+
+body.dark .property-card {
+    background: var(--card-bg);
+    border-color: var(--border);
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+body.dark .property-card::before {
+    background: #202b40;
+}
+
+body.dark .property-card p {
+    color: var(--text-body);
+}
+
+body.dark .property-number {
+    color: #475569;
+}
+
+body.dark .property-icon {
+    background: var(--soft-bg);
+}
+
+/* Team */
+body.dark .team-section {
+    background: var(--section-bg);
+}
+
+body.dark .team-card {
+    background: var(--card-bg);
+    border-color: var(--border);
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+body.dark .team-content p,
+body.dark .team-heading p {
+    color: var(--text-body);
+}
+
+body.dark .team-social a {
+    background: #f8fafc;
+    color: var(--pink-dark);
+}
+
+/* Testimonials */
+body.dark .testimonials-section {
+    background: var(--page-bg);
+}
+
+body.dark .testimonial-card {
+    background: var(--card-bg);
+    border-color: var(--border);
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+body.dark .testimonial-text {
+    color: var(--text-body);
+}
+
+body.dark .quote-icon {
+    background: var(--soft-bg);
+}
+
+body.dark .customer {
+    border-top-color: var(--border);
+}
+
+body.dark .customer img {
+    border-color: var(--card-bg);
+}
+
+/* Services */
+body.dark .flower-services {
+    background: var(--section-bg);
+}
+
+body.dark .flower-service-card {
+    background: var(--card-bg);
+    border-color: var(--border);
+    box-shadow: 0 10px 30px rgba(0,0,0,.20);
+}
+
+body.dark .flower-service-card p {
+    color: var(--text-body);
+}
+
+body.dark .flower-service-icon {
+    background: var(--soft-bg);
+}
+
+body.dark .service-number {
+    color: #475569;
+}
+
+/* Action buttons */
+body.dark .action-buttons button {
+    background: transparent;
+    color: var(--pink);
+    border-color: var(--pink);
+}
+
+body.dark .action-buttons button:hover {
+    background: var(--pink);
+    color: #fff;
+}
+
+body.dark .action-buttons button:last-child {
+    background: var(--pink);
+    color: #fff;
+}
+
+/* Theme / RTL / login / booking buttons */
+body.dark #themeBtn,
+body.dark #rtlBtn {
+    background: var(--pink);
+    color: #fff;
+}
+
+body.dark .login-btn,
+body.dark .book-btn {
+    background: #f8fafc;
+    color: #111827;
+}
+
+body.dark .login-btn:hover,
+body.dark .book-btn:hover {
+    background: var(--pink);
+    color: #fff;
+}
+
+/* Footer stays intentionally strong in both modes */
+body.dark .footer-section {
+    background: #080b12;
+}
+
+body.dark .footer-bottom {
+    border-top-color: rgba(255,255,255,.12);
+}
+
+/* Smooth theme transition for major page elements */
+.header,
+.about-section,
+.properties-section,
+.team-section,
+.testimonials-section,
+.flower-services,
+.property-card,
+.team-card,
+.testimonial-card,
+.flower-service-card,
+.banner-offer,
+.about-experience,
+.navbar,
+.dropdown-menu,
+.dropdown-content {
+    transition:
+        background-color .35s ease,
+        color .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
+}
